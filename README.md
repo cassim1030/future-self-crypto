@@ -7,7 +7,8 @@
 One short letter to my own future self about one crypto lesson, worth
 remembering. Built for make.fun
 `u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc`
-($2, deadline 2026-12-11 08:10 Taipei).
+($2, deadline 2026-12-11 08:10 Taipei) —
+[bounty page](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc).
 
 ## The letter
 
